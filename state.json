@@ -29,11 +29,11 @@
   },
   "B0GGCLDXZL": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Perfect Order Elite Trainer Box, 1 Pieza",
-    "in_stock": false
+    "in_stock": true
   },
   "B0GG11K25W": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Perfect Order Booster Bundle",
-    "in_stock": true
+    "in_stock": false
   },
   "B0FVTJ5MHV": {
     "name": "Juego de cartas coleccionables de Pokemon TCG Mega Evolutions Mini latas \u2013 2 paquetes, 1 Rivales Destinados, 1 pegatina Mega Evolution Plus y tarjeta de arte (Mega Gardevoir)",
@@ -53,7 +53,7 @@
   },
   "B09ZKRTYHT": {
     "name": "Pokemon TCG GO Elite - Caja de Entrenamiento",
-    "in_stock": true
+    "in_stock": false
   },
   "B0GV1Q677Y": {
     "name": "Pok\u00e9mon Paquete de Sobres de Refuerzo de Megaevoluci\u00f3n-Equilibrio Perfecto de JCC Producto en Espa\u00f1ol de Lationamerica",
@@ -197,7 +197,7 @@
   },
   "B0GYG28GK5": {
     "name": "Pok\u00e9mon TCG Mega Evolution Ascended Heroes Elite Trainer Box + Chaos Rising Elite Trainer Box",
-    "in_stock": true
+    "in_stock": false
   },
   "B0GYG18J2K": {
     "name": "Pok\u00e9mon TCG Mega Evolution Ascended Heroes Elite Trainer Box + Perfect Order Elite Trainer Box",
@@ -205,7 +205,7 @@
   },
   "B0DYR8D7YC": {
     "name": "Pok\u00e9mon TCG: Scarlet & Violet\u2014Prismatic Evolutions Super-Premium Collection",
-    "in_stock": true
+    "in_stock": false
   },
   "B0GZ44CXS4": {
     "name": "Pokemon TCG Caja de Booster - CBB5C: Vol. 5 Paquete de Gemas (Chino)",
@@ -293,7 +293,7 @@
   },
   "B0GXJ8CSTY": {
     "name": "Pok\u00e9mon Mega Greninja ex Premium Collection",
-    "in_stock": false
+    "in_stock": true
   },
   "B0F1DGS4J7": {
     "name": "Lot de 1 soporte de acr\u00edlico para Pok\u00e9mon TCG Ultra Premium Collection Dracaufeu",
@@ -361,7 +361,7 @@
   },
   "B0FP3SBK1S": {
     "name": "Pok\u00e9mon TCG: Cofre coleccionista - oto\u00f1o 2025",
-    "in_stock": false
+    "in_stock": true
   },
   "B0GVBCLLNR": {
     "name": "Pokemon TCG Juego de cartas coleccionables de pedido perfecto, paquete de refuerzo individual con tarjeta promocional Makuhita y moneda Snorlax",
@@ -625,7 +625,7 @@
   },
   "B0FPDLTVVV": {
     "name": "Pok\u00e9mon TCG: Mega Charizard X ex Ultra-Premium Collection",
-    "in_stock": true
+    "in_stock": false
   },
   "B0FN8Z7HYH": {
     "name": "Pok\u00e9mon TCG: Team Rocket\u2019s Moltres ex Ultra-Premium Collection",
@@ -833,7 +833,7 @@
   },
   "B0DTY5228W": {
     "name": "Pok\u00e9mon TCG: Charizard ex Special Collection",
-    "in_stock": true
+    "in_stock": false
   },
   "B0F4W3Q5YG": {
     "name": "Over Lu | 500pcs fundas para tarjetas, Protectores de Tarjetas Coleccionables ajuste perfecto, tarjetero de pl\u00e1stico para tarjetas de intercambio compatible con MTG, TCG (500pcs Funda Suave)",
@@ -1249,7 +1249,7 @@
   },
   "B0H77XCW4M": {
     "name": "Pok\u00e9mon TCG: 30TH Celebration Figure Collection\u2014Mew",
-    "in_stock": false
+    "in_stock": true
   },
   "B08DN23BSM": {
     "name": "Pokemon TCG: Champion's Path Elite - Caja de Entrenador, Multicolor",
@@ -1849,7 +1849,7 @@
   },
   "B0HS8RG5C9": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Flowing Fists Elite Trainer Box",
-    "in_stock": false
+    "in_stock": true
   },
   "B0HRJRT6FF": {
     "name": "Pok\u00e9mon TCG Day 2027 Collection",
@@ -1893,6 +1893,10 @@
   },
   "B0H9ZGWPKR": {
     "name": "Pok\u00e9mon Coleccion Premium Mega-Greninja ex",
+    "in_stock": false
+  },
+  "B0HR7SVT7W": {
+    "name": "Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection",
     "in_stock": false
   }
 }
