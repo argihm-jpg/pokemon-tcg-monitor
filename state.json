@@ -29,7 +29,7 @@
   },
   "B0GGCLDXZL": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Perfect Order Elite Trainer Box, 1 Pieza",
-    "in_stock": false
+    "in_stock": true
   },
   "B0GG11K25W": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Perfect Order Booster Bundle",
@@ -129,7 +129,7 @@
   },
   "B0GR6Q72ND": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Chaos Rising Booster Bundle",
-    "in_stock": false
+    "in_stock": true
   },
   "B0F6PQLR16": {
     "name": "Pok\u00e9mon TCG: Scarlet & Violet\u2014White Flare Binder Collection",
@@ -545,7 +545,7 @@
   },
   "B0HG39D87N": {
     "name": "Pok\u00e9mon Bl\u00edster de 3 Sobres de Refuerzo de Megaevoluci\u00f3n-Dominio Delta de JCC",
-    "in_stock": true
+    "in_stock": false
   },
   "B0HG3C5JK6": {
     "name": "Pok\u00e9mon Paquete de Sobres de Refuerzo de Megaevoluci\u00f3n-Dominio Delta de JCC",
@@ -688,7 +688,7 @@
     "in_stock": false
   },
   "B0CK7TYWSB": {
-    "name": "Moneda Mew Pok\u00e9mon - Grande - Rosa - Colecci\u00f3n Ultra Premium Pok\u00e9mon 151",
+    "name": "Moneda Pok\u00e9mon Mew - Grande - Rosa - Colecci\u00f3n Ultra Premium Pok\u00e9mon 151",
     "in_stock": false
   },
   "B0H28WBC9Z": {
@@ -849,7 +849,7 @@
   },
   "B0HG3M1982": {
     "name": "Pok\u00e9mon Caja de Combina y Combate de Megaevoluci\u00f3n-Dominio Delta de JCC",
-    "in_stock": false
+    "in_stock": true
   },
   "B0FK2BN732": {
     "name": "Pok\u00e9mon Pikachu V-Union Box CS0G",
@@ -1249,7 +1249,7 @@
   },
   "B0H77XCW4M": {
     "name": "Pok\u00e9mon TCG: 30TH Celebration Figure Collection\u2014Mew",
-    "in_stock": true
+    "in_stock": false
   },
   "B08DN23BSM": {
     "name": "Pokemon TCG: Champion's Path Elite - Caja de Entrenador, Multicolor",
@@ -1917,6 +1917,10 @@
   },
   "B0HP172FVH": {
     "name": "Pok\u00e9mon JCC Paquete de 6 Sobres de Refuerzo Megaevoluci\u00f3n-Dominio Delta + Mega Evolution Delta Reign Elite Trainer Box",
+    "in_stock": true
+  },
+  "B0H4PQ6LR5": {
+    "name": "Juego de Cartas Pokemon Mega Paquete de expansi\u00f3n Hadseeker Box",
     "in_stock": true
   }
 }
