@@ -385,7 +385,7 @@
   },
   "B0GYTRYV7P": {
     "name": "Pok\u00e9mon TCG: Mega Evolution-Pitch Black Paquete de Sobres",
-    "in_stock": true
+    "in_stock": false
   },
   "B0GZ9S9KDR": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Pitch Black Booster Display",
@@ -549,7 +549,7 @@
   },
   "B0HG3C5JK6": {
     "name": "Pok\u00e9mon Paquete de Sobres de Refuerzo de Megaevoluci\u00f3n-Dominio Delta de JCC",
-    "in_stock": true
+    "in_stock": false
   },
   "B0HG3RVZLW": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014 Delta Reign Booster Bundle",
@@ -1249,7 +1249,7 @@
   },
   "B0H77XCW4M": {
     "name": "Pok\u00e9mon TCG: 30TH Celebration Figure Collection\u2014Mew",
-    "in_stock": false
+    "in_stock": true
   },
   "B08DN23BSM": {
     "name": "Pokemon TCG: Champion's Path Elite - Caja de Entrenador, Multicolor",
@@ -1768,7 +1768,7 @@
     "in_stock": false
   },
   "B0H3C7XRZ4": {
-    "name": "Stellar Crystal - Caja de sobres en chino simplificado de Pok\u00e9mon CSV9c - (15 sobres)",
+    "name": "Pok\u00e9mon TCG CSV9C Stellar Crystal Booster Box Chino Simplificado, 15 Boosters/75 Cartas",
     "in_stock": false
   },
   "B0HB5VY56M": {
@@ -1910,5 +1910,13 @@
   "B0HP1MXNR3": {
     "name": "Pok\u00e9mon TCG Mega Evolution Delta Reign Elite Trainer Box TCG Mega Evolution Delta Reign Booster Bundle",
     "in_stock": false
+  },
+  "B0HTBCBZ9J": {
+    "name": "Pok\u00e9mon TCG 30 Aniversario Elite Trainer Box 2 Pack ETB",
+    "in_stock": false
+  },
+  "B0HP172FVH": {
+    "name": "Pok\u00e9mon JCC Paquete de 6 Sobres de Refuerzo Megaevoluci\u00f3n-Dominio Delta + Mega Evolution Delta Reign Elite Trainer Box",
+    "in_stock": true
   }
 }
