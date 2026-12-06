@@ -129,7 +129,7 @@
   },
   "B0GR6Q72ND": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Chaos Rising Booster Bundle",
-    "in_stock": false
+    "in_stock": true
   },
   "B0F6PQLR16": {
     "name": "Pok\u00e9mon TCG: Scarlet & Violet\u2014White Flare Binder Collection",
@@ -293,7 +293,7 @@
   },
   "B0GXJ8CSTY": {
     "name": "Pok\u00e9mon Mega Greninja ex Premium Collection",
-    "in_stock": false
+    "in_stock": true
   },
   "B0F1DGS4J7": {
     "name": "Lot de 1 soporte de acr\u00edlico para Pok\u00e9mon TCG Ultra Premium Collection Dracaufeu",
@@ -944,7 +944,7 @@
     "in_stock": false
   },
   "B0HCPYZC46": {
-    "name": "Pok\u00e9mon Tcg: Caja de Mega Latias Ex (Espa\u00f1ol)",
+    "name": "Pok\u00e9mon TCG: Caja de Mega Latias ex (Espa\u00f1ol)",
     "in_stock": false
   },
   "B0BDRWQQ26": {
@@ -1925,6 +1925,10 @@
   },
   "B0HTBF1F3B": {
     "name": "Pok\u00e9mon TCG: 30TH Celebration (Caja Sylveon EX O Caja Greninja EX SE ENV\u00cdA Aleatorio)",
+    "in_stock": false
+  },
+  "B0HNDVSLHG": {
+    "name": "Pok\u00e9mon TCG Caos Creciente Sleeved Pack (ESPA\u00d1OL) Ilustraci\u00f3n se env\u00eda Aleatorio",
     "in_stock": false
   }
 }
