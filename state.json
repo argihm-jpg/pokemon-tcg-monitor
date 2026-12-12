@@ -9,7 +9,7 @@
   },
   "B0F18B4CVX": {
     "name": "Pok\u00e9mon - Juego de Cartas Scarlet & Violet Caja de Entrenador Mega Premium (Japon\u00e9s)",
-    "in_stock": true
+    "in_stock": false
   },
   "B0GWKKDLLD": {
     "name": "Pok\u00e9mon Caja de Entrenador \u00c9lite de Megaevoluci\u00f3n-Caos Creciente de JCC Producto en Espa\u00f1ol Latinoamericano",
@@ -225,7 +225,7 @@
   },
   "B0GYTWKXTR": {
     "name": "Pok\u00e9mon TCG Mega Evolution Pitch Black Three-Booster Blister",
-    "in_stock": true
+    "in_stock": false
   },
   "B0G3CY83L5": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014 Ascended Heroes Elite Trainer Box",
@@ -573,7 +573,7 @@
   },
   "B0HG3MQDWP": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014 Delta Reign Elite Trainer Box",
-    "in_stock": false
+    "in_stock": true
   },
   "B0F2BCG1Y5": {
     "name": "Pok\u00e9mon TCG: Scarlet & Violet - Destined Rivals - Booster Bundle",
@@ -833,7 +833,7 @@
   },
   "B0DTY5228W": {
     "name": "Pok\u00e9mon TCG: Charizard ex Special Collection",
-    "in_stock": false
+    "in_stock": true
   },
   "B0F4W3Q5YG": {
     "name": "Over Lu | 500pcs fundas para tarjetas, Protectores de Tarjetas Coleccionables ajuste perfecto, tarjetero de pl\u00e1stico para tarjetas de intercambio compatible con MTG, TCG (500pcs Funda Suave)",
@@ -1949,6 +1949,6 @@
   },
   "B0H77XJC85": {
     "name": "Pok\u00e9mon TCG: 30TH Celebration Tin - Greninja EX",
-    "in_stock": false
+    "in_stock": true
   }
 }
