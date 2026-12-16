@@ -625,7 +625,7 @@
   },
   "B0FPDLTVVV": {
     "name": "Pok\u00e9mon TCG: Mega Charizard X ex Ultra-Premium Collection",
-    "in_stock": true
+    "in_stock": false
   },
   "B0FN8Z7HYH": {
     "name": "Pok\u00e9mon TCG: Team Rocket\u2019s Moltres ex Ultra-Premium Collection",
@@ -753,7 +753,7 @@
   },
   "B0HG3CDLW6": {
     "name": "Pok\u00e9mon Caja de Entrenador \u00c9lite de Megaevoluci\u00f3n-Dominio Delta de JCC",
-    "in_stock": false
+    "in_stock": true
   },
   "B0FNMXRX7Y": {
     "name": "TIME4BUY 35PT Tarjetero Magn\u00e9tico para Tarjetas Coleccionables, Card Sleeves Protecci\u00f3n UV, Fundas para Cartas, para Tarjetas de TCG, B\u00e9isbol, F\u00fatbol, Yugioh y MTG, Tarjetas de Juego (50PCS)",
@@ -1164,7 +1164,7 @@
     "in_stock": true
   },
   "B0GRCV5PN1": {
-    "name": "Pok\u00e9mon: Colecci\u00f3n Mega Emboar-ex de la expansi\u00f3n Megaevoluci\u00f3n - Ascenso Heroico del GCC Pok\u00e9mon (una carta promocional hologr\u00e1fica, una carta lenticular gigante y cuatro sobres de expansi\u00f3n)",
+    "name": "Pok\u00e9mon: Colecci\u00f3n Mega Emboar-ex de Megaevoluci\u00f3n - Ascenso Heroico del Pok\u00e9mon TCG (Una Tarjeta Promocional Holog\u00e1fica, Una Tarjeta Lenticular Gigante y Cuatro Sobres de Expansi\u00f3n)",
     "in_stock": false
   },
   "B00JTF5TT4": {
@@ -1961,6 +1961,10 @@
   },
   "B0HDSS2V23": {
     "name": "40PCS 35PT Tarjetero Magn\u00e9tico para Tarjetas Coleccionables, con 20 Fundas para Cartas y 20 Soportes, Card Sleeves Protecci\u00f3n UV, para Tarjetas de TCG, B\u00e9isbol, F\u00fatbol, Yugioh y MTG, Tarjetas de Juego",
+    "in_stock": false
+  },
+  "B0FR2RC3KG": {
+    "name": "Pokemon TCG Salamence ex & Reshiram ex Caja de Colecci\u00f3n Premium",
     "in_stock": false
   }
 }
