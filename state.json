@@ -621,11 +621,11 @@
   },
   "B0F2BDXW4J": {
     "name": "Pok\u00e9mon TCG: Scarlet & Violet - Destined Rivals - Elite Trainer Box",
-    "in_stock": true
+    "in_stock": false
   },
   "B0FPDLTVVV": {
     "name": "Pok\u00e9mon TCG: Mega Charizard X ex Ultra-Premium Collection",
-    "in_stock": false
+    "in_stock": true
   },
   "B0FN8Z7HYH": {
     "name": "Pok\u00e9mon TCG: Team Rocket\u2019s Moltres ex Ultra-Premium Collection",
@@ -753,7 +753,7 @@
   },
   "B0HG3CDLW6": {
     "name": "Pok\u00e9mon Caja de Entrenador \u00c9lite de Megaevoluci\u00f3n-Dominio Delta de JCC",
-    "in_stock": true
+    "in_stock": false
   },
   "B0FNMXRX7Y": {
     "name": "TIME4BUY 35PT Tarjetero Magn\u00e9tico para Tarjetas Coleccionables, Card Sleeves Protecci\u00f3n UV, Fundas para Cartas, para Tarjetas de TCG, B\u00e9isbol, F\u00fatbol, Yugioh y MTG, Tarjetas de Juego (50PCS)",
@@ -1397,7 +1397,7 @@
   },
   "B0H786SFFS": {
     "name": "Pok\u00e9mon TCG: 30TH Celebration Figure Collection\u2014Mewtwo",
-    "in_stock": true
+    "in_stock": false
   },
   "B0H7818RCM": {
     "name": "Pok\u00e9mon TCG: 30TH Celebration (Sylveon EX O Greninja EX SE ENV\u00cdA Aleatorio)",
@@ -1953,6 +1953,14 @@
   },
   "B0H7818VFV": {
     "name": "Pok\u00e9mon MINILATA DE CELEBRACI\u00d3N 30.\u00ba Aniversario DE JCC Producto EN ESPA\u00d1OL LATINOAMERICANO (SE ENV\u00cdA Aleatorio)",
+    "in_stock": false
+  },
+  "B0F6PV45YM": {
+    "name": "Pok\u00e9mon TCG: Unova Victini Illustration Collection",
+    "in_stock": true
+  },
+  "B0HDSS2V23": {
+    "name": "40PCS 35PT Tarjetero Magn\u00e9tico para Tarjetas Coleccionables, con 20 Fundas para Cartas y 20 Soportes, Card Sleeves Protecci\u00f3n UV, para Tarjetas de TCG, B\u00e9isbol, F\u00fatbol, Yugioh y MTG, Tarjetas de Juego",
     "in_stock": false
   }
 }
