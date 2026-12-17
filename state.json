@@ -573,7 +573,7 @@
   },
   "B0HG3MQDWP": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014 Delta Reign Elite Trainer Box",
-    "in_stock": true
+    "in_stock": false
   },
   "B0F2BCG1Y5": {
     "name": "Pok\u00e9mon TCG: Scarlet & Violet - Destined Rivals - Booster Bundle",
@@ -844,7 +844,7 @@
     "in_stock": false
   },
   "B0G3XHFBRW": {
-    "name": "Pokemon - Mega Charizard X ex - 013/094 - ME02: Llamas fantasmas (PFL) - Doble rara - Tarjeta \u00fanica",
+    "name": "Pok\u00e9mon - Mega Charizard X ex - 013/094 - ME02: Flammas Fantasmales (PFL) - Doble Rara - Tarjeta \u00danica",
     "in_stock": false
   },
   "B0HG3M1982": {
@@ -1970,5 +1970,13 @@
   "B000EBKSD4": {
     "name": "Pokemon TCG SV6.5 - Paquete de Refuerzo de f\u00e1bula Cubierta",
     "in_stock": true
+  },
+  "B0GNZ69LY3": {
+    "name": "Hasbro Gaming Adivina Qui\u00e9n? Edici\u00f3n Pok\u00e9mon | 48 Pok\u00e9mon | Divertidos Juegos Familiares | 2 Jugadores | 15 Minutos Promedio | Edad: A Partir de 6 a\u00f1os",
+    "in_stock": true
+  },
+  "B0HWK6F3MF": {
+    "name": "Pok\u00e9mon TCG Ultra-Premium Collection 30 Aniversario Noche",
+    "in_stock": false
   }
 }
