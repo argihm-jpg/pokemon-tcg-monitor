@@ -129,7 +129,7 @@
   },
   "B0GR6Q72ND": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Chaos Rising Booster Bundle",
-    "in_stock": false
+    "in_stock": true
   },
   "B0F6PQLR16": {
     "name": "Pok\u00e9mon TCG: Scarlet & Violet\u2014White Flare Binder Collection",
@@ -285,7 +285,7 @@
   },
   "B0H77XNKKK": {
     "name": "POK\u00c9MON TCG: 30TH Celebration Ultra-Premium Collection\u2014Night",
-    "in_stock": true
+    "in_stock": false
   },
   "B0FDKTRYV3": {
     "name": "Pokemon TCG Moon Poke Ball Tin Juego de cartas coleccionables contiene 3 sobres de refuerzo m\u00e1s 2 hojas de calcoman\u00edas",
@@ -2010,5 +2010,9 @@
   "B0HP1CMYMW": {
     "name": "Pok\u00e9mon Caja de Entrenador \u00c9lite de Megaevoluci\u00f3n Dominio Delta de JCC TCG Mega Evolution Delta Reign Booster Bundle",
     "in_stock": true
+  },
+  "B0H8SSYGCX": {
+    "name": "Pok\u00e9mon TCG: 30th Celebration Ditto Premium Collection (1 Tarjeta Promocional, 1 visualizaci\u00f3n de acr\u00edlico y 8 Paquetes de Refuerzo)",
+    "in_stock": false
   }
 }
