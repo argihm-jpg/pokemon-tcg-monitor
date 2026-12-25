@@ -33,7 +33,7 @@
   },
   "B0GG11K25W": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Perfect Order Booster Bundle",
-    "in_stock": false
+    "in_stock": true
   },
   "B0FVTJ5MHV": {
     "name": "Juego de cartas coleccionables de Pokemon TCG Mega Evolutions Mini latas \u2013 2 paquetes, 1 Rivales Destinados, 1 pegatina Mega Evolution Plus y tarjeta de arte (Mega Gardevoir)",
@@ -569,7 +569,7 @@
   },
   "B0HG47DGH4": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Delta Reign Build & Battle Box",
-    "in_stock": true
+    "in_stock": false
   },
   "B0HG3MQDWP": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014 Delta Reign Elite Trainer Box",
@@ -2017,6 +2017,10 @@
   },
   "B0HSLVYTDV": {
     "name": "Lote de 25 cartas coleccionables de Pok\u00e9mon, incluye 5 cartas Pokemon EX y 20 cartas de Pok\u00e9mon surtidas, colecci\u00f3n TCG inglesa para coleccionistas y jugadores",
+    "in_stock": false
+  },
+  "B08T8DT1VS": {
+    "name": "Pokemon TCG: Carpeta de coleccionista First Partner",
     "in_stock": false
   }
 }
