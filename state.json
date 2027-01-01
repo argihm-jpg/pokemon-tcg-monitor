@@ -1569,7 +1569,7 @@
   },
   "B0HKVJPJGW": {
     "name": "Pok\u00e9mon TCG: Unova Heavy Hitters Premium Collection",
-    "in_stock": false
+    "in_stock": true
   },
   "B09CLS5XNB": {
     "name": "Ultra Pro 15772 Elite Series: Pokemon Pikachu - Carpeta profesional con cierre de 9 bolsillos",
@@ -1921,7 +1921,7 @@
   },
   "B0H4PQ6LR5": {
     "name": "Juego de Cartas Pokemon Mega Paquete de expansi\u00f3n Hadseeker Box",
-    "in_stock": false
+    "in_stock": true
   },
   "B0HTBF1F3B": {
     "name": "Pok\u00e9mon TCG: 30TH Celebration (Caja Sylveon EX O Caja Greninja EX SE ENV\u00cdA Aleatorio)",
@@ -2038,5 +2038,9 @@
   "B0CMJPM5YJ": {
     "name": "Pokemon Scarlet & Violet Paradox Rift Build & Battle Box",
     "in_stock": false
+  },
+  "B0D94PJTM7": {
+    "name": "Juego de coleccionista Pok\u00e9mon Mega: 100 Cartas Pok\u00e9mon en Total, 5 Paquetes + 50 Tarjetas (Incluye 1 Tarjeta hologr\u00e1fica) + Mini Carpeta",
+    "in_stock": true
   }
 }
