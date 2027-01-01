@@ -25,7 +25,7 @@
   },
   "B0GR6N18F6": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Chaos Rising Elite Trainer Box, 1 Pieza",
-    "in_stock": true
+    "in_stock": false
   },
   "B0GGCLDXZL": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Perfect Order Elite Trainer Box, 1 Pieza",
@@ -129,7 +129,7 @@
   },
   "B0GR6Q72ND": {
     "name": "Pok\u00e9mon TCG: Mega Evolution\u2014Chaos Rising Booster Bundle",
-    "in_stock": false
+    "in_stock": true
   },
   "B0F6PQLR16": {
     "name": "Pok\u00e9mon TCG: Scarlet & Violet\u2014White Flare Binder Collection",
@@ -833,7 +833,7 @@
   },
   "B0DTY5228W": {
     "name": "Pok\u00e9mon TCG: Charizard ex Special Collection",
-    "in_stock": true
+    "in_stock": false
   },
   "B0F4W3Q5YG": {
     "name": "Over Lu | 500pcs fundas para tarjetas, Protectores de Tarjetas Coleccionables ajuste perfecto, tarjetero de pl\u00e1stico para tarjetas de intercambio compatible con MTG, TCG (500pcs Funda Suave)",
@@ -1921,7 +1921,7 @@
   },
   "B0H4PQ6LR5": {
     "name": "Juego de Cartas Pokemon Mega Paquete de expansi\u00f3n Hadseeker Box",
-    "in_stock": true
+    "in_stock": false
   },
   "B0HTBF1F3B": {
     "name": "Pok\u00e9mon TCG: 30TH Celebration (Caja Sylveon EX O Caja Greninja EX SE ENV\u00cdA Aleatorio)",
@@ -2034,5 +2034,9 @@
   "B0HVVX3VKK": {
     "name": "Mystery 4 Pok\u00e9mon TCG Booster Bundle Japon\u00e9s en Ramanan",
     "in_stock": true
+  },
+  "B0CMJPM5YJ": {
+    "name": "Pokemon Scarlet & Violet Paradox Rift Build & Battle Box",
+    "in_stock": false
   }
 }
